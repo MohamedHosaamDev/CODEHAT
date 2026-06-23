@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Simple Quiz</title>
+    <link rel="Stylesheet" href="../St.css">
+    <script src="../script.js"></script>
+</head>
+<body>
+<nav><a href="../index.html">Home</a></nav>
+<div class="quiz">
+    <h2>Programming Quiz</h2>
+
+    
+    <div class="quiz">
+        <p>1.Can the cout command be used to print text in C++?</p>
+        <label>YES</label>
+            <input type="radio" name="q1" value="YES">
+        <label>NO</label>
+            <input type="radio" name="q1" value="NO"> 
+         
+    </div>
+
+    
+    <div class="quiz">
+        <p>2. Which command prints text in C++?</p>
+        <label>printf</label>
+            <input type="radio" name="q2" value="printf"> 
+        <label>cout</label>
+            <input type="radio" name="q2" value="cout"> 
+        <label>System.out.print</label>
+            <input type="radio" name="q2" value="System.out.print"> 
+    </div>
+   
+    <pre class="quiz">
+      <h4>3.Whats the Output Of Code?
+        3.#include <iostream>
+        using namespace std;
+        int main ()
+        {
+            int n;
+            for (n = 5; n > 0; n--)
+            {
+                cout << n;
+                if (n == 3)
+                    break;
+                }
+            return 0;
+        }
+    </h4>
+    <p>
+    <label>543</label>
+    <input type="radio" name="q3" value="543">
+    <label>54</label>
+    <input type="radio" name="q3" value="54">
+    <label>5432</label>
+    <input type="radio" name="q3" value="5432"></p>
+    </pre>
+    
+    
+    
+    <div class="quiz">
+        <p>4.Which of the following is true when we talk about the if statement in C++?</p>
+     
+     <label>if expression</label>
+     <input type="radio" name="q4" value="if expression">
+     <label>if {expression}</label>
+     <input type="radio" name="q4" value="if {expression}">
+     <label>if (expression)</label>
+     <input type="radio" name="q4" value="if (expression)">
+     <label>expression if</label>
+     <input type="radio" name="q4" value="expression if">
+    </div>
+
+<div class="quiz">
+    <p>5.Which of the following is used to create a new line in C++?</p>
+    <label>n/</label>
+    <input type="radio" name="q5" value="n/">
+    <label>nc</label>
+    <input type="radio" name="q5" value="nc">
+    <label>nc/</label>
+    <input type="radio" name="q5" value="nc\">
+</div>
+
+   <div>
+    <p id="result" style="font-size: 20px; font-weight: bold; margin-top: 20px;"></p>
+     <button type="submit" onclick="check()">Submit</button>
+     <button type="reset">reset</button>
+    
+    </div>
+    
+    
+</div>
+
+ 
+
+</body>
+</html>

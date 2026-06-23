@@ -1,0 +1,173 @@
+body{
+    margin: 0;
+    padding: 0;
+    background: #e6e9bd;
+    text-align:center;
+}
+
+
+img {
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+h1 {
+    color: #000000;
+    font-size: 30px;
+}
+
+nav {
+    background: #b15ada;
+    padding: 5px;
+    border-radius: 50px;
+    width: 300px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+nav a {
+    color: rgb(49, 195, 206);
+    margin:  20px;
+    font-size: 20px;
+    
+}
+
+nav a:hover {
+    text-decoration: underline;
+    color: #d39613;
+}
+
+section ,.ind ,.lesson,.ex{
+    margin-top: 30px;
+    background: rgb(236, 203, 203);
+    width: 40%;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 20px;
+    border-radius: 17px;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.15);
+}
+
+h2 {
+    margin-top: 40px;
+    color: #007bff;
+    font-size: 24px;
+}
+ 
+.lesson {
+    width: 600px;
+    
+    text-align: left;
+}
+
+.lesson a{
+    display:grid;
+    font-size: 25px;
+    text-decoration: none;
+    color: #007bff;
+    padding: 10px 20px 10px 20px;
+    border: 7px ridge #ddd;
+    margin-bottom: 10px;
+    background: white;
+    border-radius: 10px;
+}
+.lesson a:hover {
+    background: orange;
+    color: white;
+}
+
+
+.ex{
+    width: 600px;
+    text-align: left;
+}
+
+.ex p {
+    font-size: 25px;
+    color: #000000;
+}
+
+
+.ex pre {
+    
+    background: #000000;
+    color: #30dbe0;
+    padding: 10px;
+    font-family:fantasy;
+    
+}
+
+.ex a {
+    font-size: 25px;
+    color: #007bff;
+    text-decoration:underline;
+
+}
+
+.ex a:hover{
+    color: orange;
+}
+.ex pre:hover{
+    color: lch(53.73% 75.89 317.45);
+}
+
+.quiz{
+    background-color:rgb(241, 218, 218);
+    text-align: left;
+    padding: 15px;
+    width: 50%;
+    margin: auto;
+    margin-top: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 7px lch(53.73% 75.89 317.45);
+}
+.quiz h2{
+    font-style:italic;
+    font-size: 40px;
+    text-align: center;
+    color: #000000;
+}
+
+.quiz p,h4{
+    
+   font-size: 20px;
+   margin-left: auto;
+}
+.quiz pre,label{
+    display:flexbox;
+    
+}
+label{
+    font-size: auto;
+    margin:auto ;
+        
+}
+input[type="radio"]{
+    cursor: pointer; 
+}
+
+button[type="submit"] {
+    padding: 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 20px;
+    background: #ffffff;
+    color: rgb(0, 17, 255);
+    transition: 0.5s;
+}
+button[type="reset"]{
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 20px;
+    padding: 10px;
+    background: #020101;
+    color: rgb(255, 255, 255);
+    transition: 0.5s;
+}
+
+button:hover[type="reset"]{
+    background: red;
+}
+button:hover {
+    background: #1ed40e;
+}
